@@ -1,0 +1,23 @@
+{"timestamp": "2026-11-27T15:57:20.427203+00:00", "action": "not_interested", "tier": 1, "ok": true, "aid": 117658531927917, "track_id": "web_pegasus_0.router-web-pegasus-2479516-f6fct.1795793822054.50", "reason_id": 1, "code": 0}
+{"timestamp": "2026-11-27T15:57:21.156336+00:00", "action": "block", "tier": 2, "ok": true, "mid": 3546630823349190, "already_blocked": false, "reason": "定时同秒双发(11:30/16:30)+86.7%短切片+素材搬运翻译流水线矩阵号"}
+{"timestamp": "2026-12-09T02:51:52.096295+00:00", "action": "block", "tier": 2, "ok": true, "mid": 3546879285528915, "already_blocked": false, "reason": "疑似工具号/跨平台维权马甲号（Lv.2新号、无社区原生度、混发疑似非原创风景视频）"}
+{"timestamp": "2026-12-09T03:18:12.786301+00:00", "action": "comment", "tier": 2, "ok": true, "aid": 117742921326147, "bvid": "BV12skUzBEq9", "rpid": 322639642865, "root": 0, "parent": 0, "message": "省流：所谓的“10元番茄酱”和“录音机退货单”都是网上传烂了的二手情绪模板，把未经核实的网帖当“热搜事件”批量制造焦虑再顺手恰饭，实在缺乏事实依据[吃瓜][doge]", "success_toast": "发送成功"}
+{"timestamp": "2026-12-09T03:18:22.324358+00:00", "action": "block", "tier": 2, "ok": true, "mid": 30947486, "already_blocked": false, "reason": "大量搬运未经核实网帖与情绪模板并带货恰饭"}
+{"timestamp": "2026-12-16T06:14:03.996083+00:00", "action": "block", "tier": 2, "ok": true, "mid": 3493290280225059, "already_blocked": true, "reason": "跨账号同源搬运矩阵号（与最新来源事件等同步搬运旧闻）"}
+{"timestamp": "2026-12-16T06:14:05.010558+00:00", "action": "block", "tier": 2, "ok": true, "mid": 3706954436315607, "already_blocked": false, "reason": "跨账号同源搬运矩阵号（与最新事件来源互为镜像克隆号）"}
+{"timestamp": "2026-12-16T06:14:06.008459+00:00", "action": "block", "tier": 2, "ok": true, "mid": 701492592, "already_blocked": false, "reason": "跨账号同源搬运矩阵号（与最新来源事件互为镜像克隆号）"}
+{"timestamp": "2026-12-16T06:14:07.004837+00:00", "action": "block", "tier": 2, "ok": true, "mid": 3690985613691763, "already_blocked": false, "reason": "跨账号同源搬运矩阵号（搬运完全同标题同秒数视频）"}
+{"timestamp": "2026-12-16T06:14:08.019523+00:00", "action": "block", "tier": 2, "ok": true, "mid": 3690987352230443, "already_blocked": false, "reason": "同标题搬运账号（1小时内连发7条搬运视频）"}
+{"timestamp": "2026-12-16T06:14:17.952881+00:00", "action": "block", "tier": 2, "ok": true, "mid": 273911871, "already_blocked": false, "reason": "用户确认拉黑：默认头像且动态100%为转发抽奖，疑似脚本养号"}
+{"timestamp": "2026-12-16T06:14:18.942485+00:00", "action": "block", "tier": 2, "ok": true, "mid": 84859, "already_blocked": false, "reason": "用户确认拉黑：动态100%为转发抽奖且无公开收藏，疑似抽奖/养号"}
+{"timestamp": "2026-12-16T06:14:19.951692+00:00", "action": "block", "tier": 2, "ok": true, "mid": 3546703621786302, "already_blocked": false, "reason": "用户确认拉黑：在矩阵搬运视频下高赞发布“好用心的视频”疑似话术评论"}
+{"timestamp": "2026-12-16T06:14:20.963423+00:00", "action": "block", "tier": 2, "ok": true, "mid": 336441239, "already_blocked": false, "reason": "用户确认拉黑：零动态且无公开收藏夹/签名的双空主页账号"}
+{"timestamp": "2026-12-16T06:14:28.348491+00:00", "action": "block", "tier": 2, "ok": true, "mid": 22474225, "already_blocked": false, "reason": "用户确认拉黑：零动态且无公开收藏夹/签名的双空主页账号"}
+{"timestamp": "2026-12-16T06:14:29.358164+00:00", "action": "block", "tier": 2, "ok": true, "mid": 3493264254569039, "already_blocked": false, "reason": "用户确认拉黑：零动态且无公开收藏夹的双空主页账号"}
+{"timestamp": "2026-12-16T06:14:30.346714+00:00", "action": "block", "tier": 2, "ok": true, "mid": 12333174, "already_blocked": false, "reason": "用户确认拉黑：零动态且无公开收藏夹的双空主页账号"}
+{"timestamp": "2026-12-16T06:14:31.362406+00:00", "action": "block", "tier": 2, "ok": true, "mid": 3546936854448683, "already_blocked": false, "reason": "用户确认拉黑：Lv2默认头像且仅1条动态的账号"}
+{"timestamp": "2026-12-16T12:38:39.233018+00:00", "action": "block", "tier": 2, "ok": true, "mid": 474070092, "already_blocked": false, "reason": "suspicious矩阵特征：编号昵称、60%模板化短录屏、断更近2个月、单表情配引战梗图"}
+{"timestamp": "2026-12-16T12:38:40.228728+00:00", "action": "block", "tier": 2, "ok": true, "mid": 283798032, "already_blocked": false, "reason": "休眠3年后诈尸重启、连续无字转发、引战视频下发占位词+AI拆字图"}
+{"timestamp": "2026-12-16T12:38:41.234114+00:00", "action": "block", "tier": 2, "ok": true, "mid": 43494252, "already_blocked": false, "reason": "11月30日秒级连转12条动态后零动态、引战视频下带节奏热评"}
+{"timestamp": "2026-12-16T12:38:42.243736+00:00", "action": "block", "tier": 2, "ok": true, "mid": 3546969299487547, "already_blocked": false, "reason": "低活跃小号（仅2条7秒切片、动态间隔14-29天）、单表情配讽刺图"}
+{"timestamp": "2026-12-16T12:38:43.236325+00:00", "action": "block", "tier": 2, "ok": true, "mid": 3546892134779875, "already_blocked": false, "reason": "编号命名特征（厉894）、仅1条投稿与动态、关注666粉丝17、引战热评"}
